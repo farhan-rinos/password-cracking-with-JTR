@@ -111,21 +111,21 @@ The configuration is required before performing the password-auditing exercise.
 
 > **ADD YOUR JOHNNY SETTINGS SCREENSHOT HERE**
 
-[ john the ripper](<img width="1165" height="688" alt="1 screenshot johnn ripper" src="https://github.com/user-attachments/assets/51f0e66d-0b47-4eeb-b501-3d898dc715cf" />)
+(<img width="1165" height="688" alt="1 screenshot johnn ripper" src="https://github.com/user-attachments/assets/51f0e66d-0b47-4eeb-b501-3d898dc715cf" />)
 
-![hashcrack](<img width="1366" height="768" alt="2 screenshot hashcrack" src="https://github.com/user-attachments/assets/616307ec-7c8e-4871-9b5a-607841b3816d" />)
+(<img width="1366" height="768" alt="2 screenshot hashcrack" src="https://github.com/user-attachments/assets/616307ec-7c8e-4871-9b5a-607841b3816d" />)
 
-![1 password](<img width="862" height="683" alt="3 screanshot 1 password" src="https://github.com/user-attachments/assets/8a1b4157-dff7-4cfc-9251-1d45f538ed2d" />)
+(<img width="862" height="683" alt="3 screanshot 1 password" src="https://github.com/user-attachments/assets/8a1b4157-dff7-4cfc-9251-1d45f538ed2d" />)
 
-![2 password](<img width="880" height="679" alt="5 screenshot  2 password" src="https://github.com/user-attachments/assets/84f9fdde-a94d-4c09-afc6-293006c304aa" />)
+(<img width="880" height="679" alt="5 screenshot  2 password" src="https://github.com/user-attachments/assets/84f9fdde-a94d-4c09-afc6-293006c304aa" />)
 
-![3 password](<img width="867" height="661" alt="6 screenshot 3 password" src="https://github.com/user-attachments/assets/3c5a25d9-3fdc-4216-90ee-f3bfd3eeccc0" />)
+(<img width="867" height="661" alt="6 screenshot 3 password" src="https://github.com/user-attachments/assets/3c5a25d9-3fdc-4216-90ee-f3bfd3eeccc0" />)
 
-![image](<img width="451" height="571" alt="4 screenshot image" src="https://github.com/user-attachments/assets/4da1974b-4671-4f18-ab26-bf6eac8b9261" />)
+(<img width="451" height="571" alt="4 screenshot image" src="https://github.com/user-attachments/assets/4da1974b-4671-4f18-ab26-bf6eac8b9261" />)
 
-![image](<img width="477" height="603" alt="7 screenshot 2 image" src="https://github.com/user-attachments/assets/a9737471-c5c2-4a17-9a16-7ea3839c457c" />)
+(<img width="477" height="603" alt="7 screenshot 2 image" src="https://github.com/user-attachments/assets/a9737471-c5c2-4a17-9a16-7ea3839c457c" />)
 
-![wafw00f output](<img width="442" height="633" alt="8 screenshot 3 image" src="https://github.com/user-attachments/assets/ba265132-663a-4b2a-8ca6-d24ef3280993" />
+(<img width="442" height="633" alt="8 screenshot 3 image" src="https://github.com/user-attachments/assets/ba265132-663a-4b2a-8ca6-d24ef3280993" />
 )
 
-(<img <img width="442" height="633" alt="8 screenshot 3 image" src="https://github.com/user-attachments/assets/ba265132-663a-4b2a-8ca6-d24ef3280993" />
+( <img width="442" height="633" alt="8 screenshot 3 image" src="https://github.com/user-attachments/assets/ba265132-663a-4b2a-8ca6-d24ef3280993" />
