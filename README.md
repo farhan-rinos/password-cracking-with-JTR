@@ -111,7 +111,7 @@ The configuration is required before performing the password-auditing exercise.
 
 > **ADD YOUR JOHNNY SETTINGS SCREENSHOT HERE**
 
-[ john the ripper](<img width="1165" height="688" alt="1 screenshot johnn ripper" src="https://github.com/user-attachments/assets/51f0e66d-0b47-4eeb-b501-3d898dc715cf")
+[ john the ripper](<img width="1165" height="688" alt="1 screenshot johnn ripper" src="https://github.com/user-attachments/assets/51f0e66d-0b47-4eeb-b501-3d898dc715cf" />)
 
 ![hashcrack](<img width="1366" height="768" alt="2 screenshot hashcrack" src="https://github.com/user-attachments/assets/616307ec-7c8e-4871-9b5a-607841b3816d" />)
 
@@ -127,3 +127,5 @@ The configuration is required before performing the password-auditing exercise.
 
 ![wafw00f output](<img width="442" height="633" alt="8 screenshot 3 image" src="https://github.com/user-attachments/assets/ba265132-663a-4b2a-8ca6-d24ef3280993" />
 )
+
+(<img <img width="442" height="633" alt="8 screenshot 3 image" src="https://github.com/user-attachments/assets/ba265132-663a-4b2a-8ca6-d24ef3280993" />
